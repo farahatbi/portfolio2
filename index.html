@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Atbi Farah | Premium Web Designer Portfolio</title>
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Outfit:wght@200;300;400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- SVG Noise Filter Overlay for premium paper/grain look -->
+    <svg class="noise-overlay" xmlns="http://www.w3.org/2000/svg">
+        <filter id="noiseFilter">
+            <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="3" stitchTiles="stitch" />
+        </filter>
+        <rect width="100%" height="100%" filter="url(#noiseFilter)" opacity="0.04" />
+    </svg>
+
+    <!-- Custom Cursor Follower -->
+    <div class="custom-cursor" id="customCursor"></div>
+    <div class="custom-cursor-dot" id="customCursorDot"></div>
+
+    <!-- Canvas Background -->
+    <canvas id="particleCanvas"></canvas>
+    
+    <!-- Background Grid -->
+    <div class="grid-background"></div>
+
+    <!-- Header / Logo -->
+    <header class="header">
+        <div class="logo">
+            <span class="logo-symbol">◆</span>
+            <span class="logo-text">FARAH<span class="highlight">.</span></span>
+        </div>
+    </header>
+
+    <!-- Main Content -->
+    <main>
+        <!-- Home Section -->
+        <section id="home" class="section hero-section active">
+            <div class="container hero-grid-container">
+                <div class="hero-content">
+                    <div class="hero-tag">
+                        <span class="tag-glow"></span>
+                        <span class="tag-text">Creative Web Designer</span>
+                    </div>
+                    
+                    <h1 class="hero-title reveal-text">
+                        HELLO, I'M <span class="text-glow">FARAH</span><br>
+                        WEB DESIGNER
+                    </h1>
+                    
+                    <p class="hero-subtitle reveal-text-delay">
+                        I'm a web designer with extensive experience for over 4 years. My expertise is to create website design, graphic design, and many more.
+                    </p>
+                    
+                    <div class="hero-actions reveal-text-delay">
+                        <a href="#projects" class="btn btn-primary scroll-to">
+                            <span>Explore Projects</span>
+                            <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                            </svg>
+                        </a>
+                        <a href="#contact" class="btn btn-secondary scroll-to">
+                            <span>Get In Touch</span>
+                        </a>
+                    </div>
+                </div>
+                
+                <div class="hero-visual reveal-text-delay">
+                    <div class="avatar-card glass-card">
+                        <div class="card-glow"></div>
+                        <img src="assets/avatar.png" alt="Farah Avatar" class="avatar-img">
+                    </div>
+                </div>
+            </div>
+            <div class="hero-bottom-scroll">
+                <span class="scroll-mouse">
+                    <span class="scroll-wheel"></span>
+                </span>
+                <span class="scroll-label">Scroll to explore</span>
+            </div>
+        </section>
+
+        <!-- About Me Section -->
+        <section id="about" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-num">01 /</span>
+                    <h2 class="section-title">ABOUT ME</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="about-grid">
+                    <div class="about-bio-card glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="card-title text-glow">The Story</h3>
+                        <p class="bio-text">
+                            Hello! My name is Atbi Farah. I am a professional web designer with over 4 years of experience crafting high-fidelity interface layouts and visual branding structures. 
+                        </p>
+                        <p class="bio-text">
+                            I hold a Licence in Informatique (Bachelor's in Computer Science), which gives me a strong technical baseline. I combine design aesthetics with code to build beautiful, functional web solutions.
+                        </p>
+                    </div>
+
+                    <div class="about-timeline-card glass-card">
+                        <div class="card-glow"></div>
+                        <h3 class="card-title text-glow">Journey</h3>
+                        <div class="timeline">
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2022 - 2025</div>
+                                <div class="timeline-content">
+                                    <h4>Licence en Informatique</h4>
+                                    <p>Completed academic degree in computer science, focusing on algorithmic structures and web databases.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2023 - Present</div>
+                                <div class="timeline-content">
+                                    <h4>Professional Internships (Stages)</h4>
+                                    <p>Gained rich experience building real-world interfaces, UI design iterations, and graphic assets.</p>
+                                </div>
+                            </div>
+                            <div class="timeline-item">
+                                <div class="timeline-dot"></div>
+                                <div class="timeline-date">2021 - Present</div>
+                                <div class="timeline-content">
+                                    <h4>Freelance Web & Graphic Designer</h4>
+                                    <p>Designed corporate layouts, graphic elements, interface maps, and modern applications.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Skills Section -->
+        <section id="skills" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-num">02 /</span>
+                    <h2 class="section-title">SKILLS & COMPETENCES</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <!-- Bento Grid Layout for Skills -->
+                <div class="bento-grid">
+                    <!-- Bento Box 1: Core Technologies (Large Area) -->
+                    <div class="bento-card bento-w2 bento-h2 glass-card">
+                        <div class="card-glow"></div>
+                        <div class="bento-card-content">
+                            <span class="bento-tag">Core Tech</span>
+                            <h3 class="bento-title text-glow">Development & Design</h3>
+                            <p class="bento-desc">Creating engaging web layouts and responsive interfaces with clean, functional backend structures.</p>
+                            <div class="skills-tags">
+                                <span class="skill-pill">HTML5</span>
+                                <span class="skill-pill">CSS3</span>
+                                <span class="skill-pill">JavaScript</span>
+                                <span class="skill-pill">React</span>
+                                <span class="skill-pill">Next.js</span>
+                                <span class="skill-pill">Node.js</span>
+                                <span class="skill-pill">Django</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bento Box 2: Core Philosophy (Medium Area) -->
+                    <div class="bento-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="bento-card-content">
+                            <span class="bento-tag">Philosophy</span>
+                            <h3 class="bento-title">Pixel Perfection</h3>
+                            <p class="bento-desc">Treating UI design as a form of art. Every transition is timed, every pixel aligned, and every hover calculated.</p>
+                        </div>
+                    </div>
+
+                    <!-- Bento Box 3: Motion & Animation (Wide Area) -->
+                    <div class="bento-card bento-w2 glass-card">
+                        <div class="card-glow"></div>
+                        <div class="bento-card-content">
+                            <span class="bento-tag">Creative</span>
+                            <h3 class="bento-title text-glow">Motion & Interaction</h3>
+                            <p class="bento-desc">Leveraging physics-based motion, SVG animations, WebGL shaders, and canvas engines to bring static grids to life.</p>
+                            <div class="skills-tags">
+                                <span class="skill-pill">Framer Motion</span>
+                                <span class="skill-pill">GSAP</span>
+                                <span class="skill-pill">Canvas 2D</span>
+                                <span class="skill-pill">Three.js / WebGL</span>
+                                <span class="skill-pill">CSS Keyframes</span>
+                            </div>
+                        </div>
+                    </div>
+
+                    <!-- Bento Box 4: Design Systems (Small Area) -->
+                    <div class="bento-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="bento-card-content">
+                            <span class="bento-tag">Design</span>
+                            <h3 class="bento-title">UI/UX Systems</h3>
+                            <p class="bento-desc">Building and scaling dynamic design tokens, color harmonies, typography scales, and modular component systems.</p>
+                        </div>
+                    </div>
+
+                    <!-- Bento Box 5: Technical Achievements (Small Area) -->
+                    <div class="bento-card glass-card">
+                        <div class="card-glow"></div>
+                        <div class="bento-card-content">
+                            <span class="bento-tag">Performance</span>
+                            <h3 class="bento-title">Speed & SEO</h3>
+                            <p class="bento-desc">Highly optimized layouts scoring 100 on Lighthouse, utilizing modern lazy-loading and lightweight visual techniques.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Projects Section -->
+        <section id="projects" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-num">03 /</span>
+                    <h2 class="section-title">SELECTED WORKS</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="projects-grid">
+                    <!-- Project 1 -->
+                    <div class="project-card glass-card" data-project="1">
+                        <div class="card-glow"></div>
+                        <div class="project-img-wrapper">
+                            <img src="assets/cat_gallery.png" alt="Gallery of Cats Cover" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-category">Interactive App</span>
+                                <span class="project-year">2026</span>
+                            </div>
+                            <h3 class="project-title text-glow">Gallery of Cats</h3>
+                            <p class="project-desc">A fun interactive portal featuring randomized high-fidelity cat imagery and cat details.</p>
+                            <span class="project-link">Launch Project</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 2 -->
+                    <div class="project-card glass-card" data-project="2">
+                        <div class="card-glow"></div>
+                        <div class="project-img-wrapper">
+                            <img src="assets/calculator.png" alt="Premium Calculator Cover" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-category">Utility Engine</span>
+                                <span class="project-year">2026</span>
+                            </div>
+                            <h3 class="project-title text-glow">Premium Calculator</h3>
+                            <p class="project-desc">A fully functional, sleek interactive calculator with advanced theme components.</p>
+                            <span class="project-link">Launch Project</span>
+                        </div>
+                    </div>
+
+                    <!-- Project 3 -->
+                    <div class="project-card glass-card" data-project="3">
+                        <div class="card-glow"></div>
+                        <div class="project-img-wrapper">
+                            <img src="assets/login.png" alt="Secure Login Interface Cover" class="project-img">
+                        </div>
+                        <div class="project-info">
+                            <div class="project-meta">
+                                <span class="project-category">Security Form</span>
+                                <span class="project-year">2026</span>
+                            </div>
+                            <h3 class="project-title text-glow">Secure Login Interface</h3>
+                            <p class="project-desc">A gorgeous glassmorphic login screen simulation with custom verification animation loops.</p>
+                            <span class="project-link">Launch Project</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Contact Section -->
+        <section id="contact" class="section">
+            <div class="container">
+                <div class="section-header">
+                    <span class="section-num">04 /</span>
+                    <h2 class="section-title">GET IN TOUCH</h2>
+                    <div class="section-line"></div>
+                </div>
+
+                <div class="contact-wrapper">
+                    <div class="contact-info">
+                        <h3 class="contact-cta text-glow">Let's create something extraordinary together.</h3>
+                        <p class="contact-desc">
+                            Have an interesting project, design system, or application challenge you want solved? Drop me a line, and let's coordinate a session.
+                        </p>
+                        <div class="contact-details">
+                            <div class="contact-detail-item">
+                                <span class="detail-label">Email</span>
+                                <a href="mailto:farahatbi41@gmail.com" class="detail-value text-glow">farahatbi41@gmail.com</a>
+                            </div>
+                            <div class="contact-detail-item">
+                                <span class="detail-label">Socials</span>
+                                <div class="social-links">
+                                    <a href="#" class="social-link">Github</a>
+                                    <a href="#" class="social-link">LinkedIn</a>
+                                    <a href="#" class="social-link">Twitter</a>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="contact-form-wrapper glass-card">
+                        <div class="card-glow"></div>
+                        <form class="contact-form" id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" class="form-input" placeholder=" " required autocomplete="off">
+                                <label for="name" class="form-label">Your Name</label>
+                                <span class="form-border-glow"></span>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" class="form-input" placeholder=" " required autocomplete="off">
+                                <label for="email" class="form-label">Your Email</label>
+                                <span class="form-border-glow"></span>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" class="form-input form-textarea" placeholder=" " required></textarea>
+                                <label for="message" class="form-label">Message</label>
+                                <span class="form-border-glow"></span>
+                            </div>
+                            <button type="submit" class="btn btn-primary btn-submit">
+                                <span>Send Transmission</span>
+                                <svg class="btn-arrow" width="16" height="16" viewBox="0 0 16 16" fill="none">
+                                    <path d="M6 12L10 8L6 4" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/>
+                                </svg>
+                            </button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Floating Dock Navigation -->
+    <div class="dock-container">
+        <nav class="dock">
+            <a href="#home" class="dock-item active" data-tooltip="Home">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path>
+                    <polyline points="9 22 9 12 15 12 15 22"></polyline>
+                </svg>
+            </a>
+            <a href="#about" class="dock-item" data-tooltip="About">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"></path>
+                    <circle cx="12" cy="7" r="4"></circle>
+                </svg>
+            </a>
+            <a href="#skills" class="dock-item" data-tooltip="Skills">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <rect x="3" y="3" width="7" height="9"></rect>
+                    <rect x="14" y="3" width="7" height="5"></rect>
+                    <rect x="14" y="12" width="7" height="9"></rect>
+                    <rect x="3" y="16" width="7" height="5"></rect>
+                </svg>
+            </a>
+            <a href="#projects" class="dock-item" data-tooltip="Projects">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M22 19a2 2 0 0 1-2 2H4a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h5l2 3h9a2 2 0 0 1 2 2z"></path>
+                </svg>
+            </a>
+            <a href="#contact" class="dock-item" data-tooltip="Contact">
+                <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                    <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z"></path>
+                    <polyline points="22,6 12,13 2,6"></polyline>
+                </svg>
+            </a>
+        </nav>
+    </div>
+
+    <!-- Project Detail Modal -->
+    <div class="modal" id="projectModal">
+        <div class="modal-backdrop" id="modalBackdrop"></div>
+        <div class="modal-content glass-card">
+            <div class="card-glow"></div>
+            <button class="modal-close" id="modalClose">&times;</button>
+            <div class="modal-body" id="modalBody">
+                <!-- Programmatically populated -->
+            </div>
+        </div>
+    </div>
+
+    <!-- Toast Notification for form submission -->
+    <div class="toast" id="toast">Transmission received! I will connect with you shortly.</div>
+
+    <script src="script.js"></script>
+</body>
+</html>
